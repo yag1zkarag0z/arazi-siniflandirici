@@ -1,0 +1,89 @@
+{
+  "architecture": "residual",
+  "temperature": 1.25611,
+  "min_score": 0.62,
+  "validation": {
+    "accuracy": 0.9011111111111111,
+    "macro_f1": 0.8673395877794807,
+    "nll": 0.29615339636802673,
+    "coverage": 0.9135185185185185,
+    "shown_accuracy": 0.9408068112710318
+  },
+  "test": {
+    "accuracy": 0.8714814814814815,
+    "macro_f1": 0.8299551693872826,
+    "nll": 0.3438433110713959,
+    "coverage": 0.8788888888888889,
+    "shown_accuracy": 0.9266750948166877
+  },
+  "degraded_test": {
+    "accuracy": 0.3774074074074074,
+    "macro_f1": 0.29719462615261316,
+    "nll": 3.26275897026062,
+    "coverage": 0.8492592592592593,
+    "shown_accuracy": 0.3883558656781509
+  },
+  "turkey_proxy": {
+    "tree": {
+      "chips": 0,
+      "correct": 0
+    },
+    "water": {
+      "chips": 1,
+      "correct": 1
+    },
+    "crop": {
+      "chips": 4,
+      "correct": 3
+    }
+  },
+  "domain": {
+    "min_logit": -0.7770082215422617,
+    "train_satellite_images": 4000,
+    "train_photo_images": 3000,
+    "test_photo_images": 1000,
+    "test_photos_rejected": 960,
+    "test_cleared_fraction": 0.9972222222222222,
+    "degraded_test_cleared_fraction": 0.9896296296296296
+  },
+  "baseline": {
+    "architecture": "cnn",
+    "temperature": 1.21445,
+    "min_score": 0.59,
+    "validation": {
+      "accuracy": 0.8324074074074074,
+      "macro_f1": 0.7825868466653637,
+      "nll": 0.4648994505405426,
+      "coverage": 0.8492592592592593,
+      "shown_accuracy": 0.9010030527692978
+    },
+    "test": {
+      "accuracy": 0.789074074074074,
+      "macro_f1": 0.7506050067716897,
+      "nll": 0.6552046537399292,
+      "coverage": 0.8214814814814815,
+      "shown_accuracy": 0.8663210099188458
+    },
+    "degraded_test": {
+      "accuracy": 0.2638888888888889,
+      "macro_f1": 0.14218941236172,
+      "nll": 4.172763824462891,
+      "coverage": 0.8174074074074074,
+      "shown_accuracy": 0.285455369279565
+    },
+    "turkey_proxy": {
+      "tree": {
+        "chips": 0,
+        "correct": 0
+      },
+      "water": {
+        "chips": 1,
+        "correct": 1
+      },
+      "crop": {
+        "chips": 4,
+        "correct": 1
+      }
+    }
+  }
+}

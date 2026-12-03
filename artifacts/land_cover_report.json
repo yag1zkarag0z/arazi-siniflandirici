@@ -1,0 +1,470 @@
+{
+  "reference": "ESA WorldCover 2021 v200",
+  "model": "Four-band U-Net",
+  "target_date": "2021-07-16",
+  "selected_epoch": 13,
+  "train_patches": 491,
+  "validation": {
+    "macro_iou": 0.37682480694722004,
+    "pixel_accuracy": 0.7539883017300416,
+    "class_iou": {
+      "tree": 0.6208528562639027,
+      "low_veg": 0.05003150598613736,
+      "crop": 0.1922146470200132,
+      "built": 0.33915480810694265,
+      "bare": 0.10144927536231885,
+      "water": 0.9572457489440052
+    },
+    "reference_pixel_counts": {
+      "tree": 32212,
+      "low_veg": 6416,
+      "crop": 10563,
+      "built": 3740,
+      "bare": 198,
+      "water": 35944
+    },
+    "confusion": [
+      [
+        26236,
+        899,
+        4331,
+        319,
+        24,
+        403
+      ],
+      [
+        2958,
+        397,
+        2721,
+        215,
+        84,
+        41
+      ],
+      [
+        6517,
+        378,
+        3496,
+        124,
+        19,
+        29
+      ],
+      [
+        500,
+        198,
+        303,
+        1573,
+        679,
+        487
+      ],
+      [
+        0,
+        4,
+        21,
+        40,
+        105,
+        28
+      ],
+      [
+        71,
+        40,
+        249,
+        200,
+        31,
+        35353
+      ]
+    ],
+    "region_pixel_accuracy": {
+      "Carso": 0.8524012031946894,
+      "Pavia": 0.4879754492608221,
+      "Venice": 0.9522310734778007
+    }
+  },
+  "test": {
+    "macro_iou": 0.40791794788683816,
+    "pixel_accuracy": 0.6218092654310584,
+    "class_iou": {
+      "tree": 0.4275723809967831,
+      "low_veg": 0.3578499064335033,
+      "crop": 0.059426692032373524,
+      "built": 0.7290526010264259,
+      "bare": 0.1808704527228986,
+      "water": 0.6927356541090447
+    },
+    "reference_pixel_counts": {
+      "tree": 29033,
+      "low_veg": 42705,
+      "crop": 28169,
+      "built": 64264,
+      "bare": 7547,
+      "water": 12213
+    },
+    "confusion": [
+      [
+        18342,
+        6582,
+        0,
+        3969,
+        126,
+        14
+      ],
+      [
+        10186,
+        27728,
+        213,
+        3252,
+        1293,
+        33
+      ],
+      [
+        1261,
+        23498,
+        1843,
+        201,
+        1343,
+        23
+      ],
+      [
+        2322,
+        2966,
+        48,
+        55260,
+        3384,
+        284
+      ],
+      [
+        16,
+        1727,
+        63,
+        3245,
+        2481,
+        15
+      ],
+      [
+        80,
+        7,
+        2520,
+        866,
+        24,
+        8716
+      ]
+    ],
+    "region_pixel_accuracy": {
+      "Ankara": 0.5736459350917182,
+      "Izmir": 0.7805560080360536,
+      "Manavgat": 0.6590613130765057,
+      "Mogan Lake": 0.1922437522143188,
+      "Samsun": 0.9029761255859587
+    }
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 1.3956022608664729,
+      "validation_macro_iou": 0.1389316406421633
+    },
+    {
+      "epoch": 2,
+      "loss": 1.1259362466873661,
+      "validation_macro_iou": 0.22426502926287337
+    },
+    {
+      "epoch": 3,
+      "loss": 0.9721593587629257,
+      "validation_macro_iou": 0.35116847262740203
+    },
+    {
+      "epoch": 4,
+      "loss": 0.8965054212077972,
+      "validation_macro_iou": 0.2092999837341519
+    },
+    {
+      "epoch": 5,
+      "loss": 0.8397167517292884,
+      "validation_macro_iou": 0.34261522854431953
+    },
+    {
+      "epoch": 6,
+      "loss": 0.765038380699773,
+      "validation_macro_iou": 0.3157828376339949
+    },
+    {
+      "epoch": 7,
+      "loss": 0.7402615066497557,
+      "validation_macro_iou": 0.3541000146423406
+    },
+    {
+      "epoch": 8,
+      "loss": 0.7392577730840252,
+      "validation_macro_iou": 0.3100285613785256
+    },
+    {
+      "epoch": 9,
+      "loss": 0.7532343691395175,
+      "validation_macro_iou": 0.3056410167853362
+    },
+    {
+      "epoch": 10,
+      "loss": 0.6754913762692483,
+      "validation_macro_iou": 0.33707253685297195
+    },
+    {
+      "epoch": 11,
+      "loss": 0.6683125044068983,
+      "validation_macro_iou": 0.3469665347128701
+    },
+    {
+      "epoch": 12,
+      "loss": 0.6290039016354468,
+      "validation_macro_iou": 0.37491015718320114
+    },
+    {
+      "epoch": 13,
+      "loss": 0.5758228763457267,
+      "validation_macro_iou": 0.37682480694722004
+    }
+  ],
+  "skipped": [
+    {
+      "split": "test",
+      "region": "Aladaglar",
+      "reason": "Sentinel-2 katalo\u011funa ula\u015f\u0131lamad\u0131. Tekrar dene."
+    },
+    {
+      "split": "validation",
+      "region": "Brno",
+      "reason": "Sentinel-2 bantlar\u0131 okunamad\u0131 (CURL error: Resolving timed out after 8001 milliseconds)."
+    }
+  ],
+  "areas": {
+    "train": [
+      {
+        "region": "Arcachon",
+        "lon": -1.14,
+        "lat": 44.65,
+        "scene": "S2A_30TXQ_20210717_0_L2A",
+        "acquired": "2021-07-17T11:08:50.975000Z",
+        "labeled_pixels": 33727
+      },
+      {
+        "region": "Axios delta",
+        "lon": 22.71,
+        "lat": 40.53,
+        "scene": "S2A_34TFK_20210717_0_L2A",
+        "acquired": "2021-07-17T09:29:24.995000Z",
+        "labeled_pixels": 20591
+      },
+      {
+        "region": "Bordeaux",
+        "lon": -0.51,
+        "lat": 44.89,
+        "scene": "S2A_30TXQ_20210717_0_L2A",
+        "acquired": "2021-07-17T11:08:50.975000Z",
+        "labeled_pixels": 35789
+      },
+      {
+        "region": "Cap de Creus",
+        "lon": 3.29,
+        "lat": 42.32,
+        "scene": "S2B_31TEG_20210716_0_L2A",
+        "acquired": "2021-07-16T10:49:25.278000Z",
+        "labeled_pixels": 35342
+      },
+      {
+        "region": "Fontainebleau",
+        "lon": 2.64,
+        "lat": 48.46,
+        "scene": "S2B_31UDP_20210719_0_L2A",
+        "acquired": "2021-07-19T10:57:44.944000Z",
+        "labeled_pixels": 36864
+      },
+      {
+        "region": "Gdansk",
+        "lon": 18.68,
+        "lat": 54.39,
+        "scene": "S2A_34UCF_20210716_0_L2A",
+        "acquired": "2021-07-16T09:55:36.742000Z",
+        "labeled_pixels": 25117
+      },
+      {
+        "region": "Hamburg",
+        "lon": 9.96,
+        "lat": 53.54,
+        "scene": "S2B_32UNE_20210716_0_L2A",
+        "acquired": "2021-07-16T10:46:00.015000Z",
+        "labeled_pixels": 33243
+      },
+      {
+        "region": "Hymettus",
+        "lon": 23.83,
+        "lat": 37.95,
+        "scene": "S2A_34SGH_20210714_1_L2A",
+        "acquired": "2021-07-14T09:19:54.553000Z",
+        "labeled_pixels": 36864
+      },
+      {
+        "region": "Langon",
+        "lon": -0.24,
+        "lat": 44.55,
+        "scene": "S2A_30TYQ_20210717_0_L2A",
+        "acquired": "2021-07-17T11:08:46.953000Z",
+        "labeled_pixels": 36329
+      },
+      {
+        "region": "Larissa",
+        "lon": 22.49,
+        "lat": 39.6,
+        "scene": "S2A_34SFJ_20210717_0_L2A",
+        "acquired": "2021-07-17T09:29:39.534000Z",
+        "labeled_pixels": 36338
+      },
+      {
+        "region": "Mazury",
+        "lon": 21.66,
+        "lat": 53.81,
+        "scene": "S2A_34UEE_20210716_0_L2A",
+        "acquired": "2021-07-16T09:55:41.923000Z",
+        "labeled_pixels": 35129
+      },
+      {
+        "region": "Potsdam",
+        "lon": 13.09,
+        "lat": 52.43,
+        "scene": "S2A_32UQD_20210715_0_L2A",
+        "acquired": "2021-07-15T10:26:14.409000Z",
+        "labeled_pixels": 35631
+      },
+      {
+        "region": "Poznan",
+        "lon": 16.99,
+        "lat": 52.39,
+        "scene": "S2A_33UXU_20210719_0_L2A",
+        "acquired": "2021-07-19T10:06:07.074000Z",
+        "labeled_pixels": 30640
+      },
+      {
+        "region": "Poznan farmland",
+        "lon": 17.22,
+        "lat": 52.45,
+        "scene": "S2B_33UXU_20210714_0_L2A",
+        "acquired": "2021-07-14T10:06:05.772000Z",
+        "labeled_pixels": 19615
+      },
+      {
+        "region": "Saxon Switzerland",
+        "lon": 14.1,
+        "lat": 50.92,
+        "scene": "S2A_33UVS_20210712_0_L2A",
+        "acquired": "2021-07-12T10:16:40.529000Z",
+        "labeled_pixels": 27497
+      },
+      {
+        "region": "Spreewald",
+        "lon": 14.04,
+        "lat": 51.87,
+        "scene": "S2B_33UVT_20210710_0_L2A",
+        "acquired": "2021-07-10T10:26:21.303000Z",
+        "labeled_pixels": 32600
+      },
+      {
+        "region": "Tabernas",
+        "lon": -2.41,
+        "lat": 37.04,
+        "scene": "S2A_30SWG_20210717_1_L2A",
+        "acquired": "2021-07-17T11:10:49.658000Z",
+        "labeled_pixels": 36832
+      },
+      {
+        "region": "Thessaloniki",
+        "lon": 22.89,
+        "lat": 40.65,
+        "scene": "S2A_34TFL_20210717_0_L2A",
+        "acquired": "2021-07-17T09:29:10.649000Z",
+        "labeled_pixels": 31541
+      },
+      {
+        "region": "Valencia",
+        "lon": -0.35,
+        "lat": 39.36,
+        "scene": "S2A_30SYJ_20210714_0_L2A",
+        "acquired": "2021-07-14T11:00:18.123000Z",
+        "labeled_pixels": 19668
+      },
+      {
+        "region": "Zaragoza",
+        "lon": -0.9,
+        "lat": 41.64,
+        "scene": "S2A_30TXM_20210717_1_L2A",
+        "acquired": "2021-07-17T11:09:34.100000Z",
+        "labeled_pixels": 36784
+      }
+    ],
+    "validation": [
+      {
+        "region": "Carso",
+        "lon": 13.76,
+        "lat": 45.72,
+        "scene": "S2B_33TVL_20210714_0_L2A",
+        "acquired": "2021-07-14T10:08:08.801000Z",
+        "labeled_pixels": 19282
+      },
+      {
+        "region": "Pavia",
+        "lon": 9.18,
+        "lat": 45.17,
+        "scene": "S2B_32TNR_20210720_0_L2A",
+        "acquired": "2021-07-20T10:28:16.165000Z",
+        "labeled_pixels": 33889
+      },
+      {
+        "region": "Venice",
+        "lon": 12.29,
+        "lat": 45.46,
+        "scene": "S2A_32TQR_20210712_0_L2A",
+        "acquired": "2021-07-12T10:18:13.536000Z",
+        "labeled_pixels": 35902
+      }
+    ],
+    "test": [
+      {
+        "region": "Ankara",
+        "lon": 32.76,
+        "lat": 39.89,
+        "scene": "S2A_36TVK_20210715_1_L2A",
+        "acquired": "2021-07-15T08:49:09.355000Z",
+        "labeled_pixels": 36852
+      },
+      {
+        "region": "Izmir",
+        "lon": 27.15,
+        "lat": 38.44,
+        "scene": "S2B_35SNC_20210716_1_L2A",
+        "acquired": "2021-07-16T09:09:44.841000Z",
+        "labeled_pixels": 36834
+      },
+      {
+        "region": "Manavgat",
+        "lon": 31.42,
+        "lat": 36.86,
+        "scene": "S2A_36SUF_20210715_1_L2A",
+        "acquired": "2021-07-15T08:50:10.806000Z",
+        "labeled_pixels": 36860
+      },
+      {
+        "region": "Mogan Lake",
+        "lon": 32.8,
+        "lat": 39.74,
+        "scene": "S2A_36SVJ_20210715_1_L2A",
+        "acquired": "2021-07-15T08:49:23.792000Z",
+        "labeled_pixels": 36693
+      },
+      {
+        "region": "Samsun",
+        "lon": 36.32,
+        "lat": 41.29,
+        "scene": "S2B_36TYL_20210717_0_L2A",
+        "acquired": "2021-07-17T08:38:46.888000Z",
+        "labeled_pixels": 36692
+      }
+    ]
+  }
+}

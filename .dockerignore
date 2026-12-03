@@ -1,0 +1,8 @@
+.git
+.venv
+**/__pycache__
+data
+web/.vercel
+web/dist
+web/dist-upload
+web/node_modules

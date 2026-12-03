@@ -1,0 +1,77 @@
+{
+  "event": "Copernicus EMSR527 wildfires on Evia, Greece, August 2021",
+  "source": "https://cems-mapping-website.s3.eu-west-1.amazonaws.com/static/activations/EMSR527/EMSR527_AOI01_DEL_MONIT03_r1_RTP01_v1_vector.zip",
+  "reference_layer": "EMSR527_AOI01_DEL_MONIT03_observedEventA_r1_v1.json",
+  "notes": "Spot check only. Fire perimeter and land-cover class changes describe different outcomes. Outside the perimeter, other changes or errors can occur.",
+  "areas": [
+    {
+      "bbox": [
+        23.206164204119215,
+        38.80922026590011,
+        23.233835795880783,
+        38.83077973409989
+      ],
+      "scene_ids": [
+        "S2A_34SFH_20210724_0_L2A",
+        "S2A_34SFH_20210826_1_L2A"
+      ],
+      "acquired": [
+        "2021-07-24T09:19:57.552000Z",
+        "2021-08-26T09:29:52.467000Z"
+      ],
+      "common_clear_fraction": 0.606875,
+      "inside_clear_pixels": 15156,
+      "outside_clear_pixels": 19800,
+      "inside_changed_pixels": 14242,
+      "outside_changed_pixels": 16310,
+      "inside_change_fraction": 0.9396938506202164,
+      "outside_change_fraction": 0.8237373737373738
+    },
+    {
+      "bbox": [
+        23.406171968142903,
+        38.76922026590011,
+        23.4338280318571,
+        38.79077973409989
+      ],
+      "scene_ids": [
+        "S2A_34SGH_20210724_0_L2A",
+        "S2A_34SGJ_20210826_1_L2A"
+      ],
+      "acquired": [
+        "2021-07-24T09:19:54.808000Z",
+        "2021-08-26T09:29:34.520000Z"
+      ],
+      "common_clear_fraction": 0.4603993055555556,
+      "inside_clear_pixels": 12475,
+      "outside_clear_pixels": 14044,
+      "inside_changed_pixels": 10885,
+      "outside_changed_pixels": 11821,
+      "inside_change_fraction": 0.8725450901803607,
+      "outside_change_fraction": 0.8417117630304757
+    },
+    {
+      "bbox": [
+        23.16614862961491,
+        38.88922026590011,
+        23.19385137038509,
+        38.91077973409989
+      ],
+      "scene_ids": [
+        "S2A_34SFJ_20210727_1_L2A",
+        "S2A_34SFJ_20210826_0_L2A"
+      ],
+      "acquired": [
+        "2021-07-27T09:29:39.636000Z",
+        "2021-08-26T09:29:38.131000Z"
+      ],
+      "common_clear_fraction": 0.7781944444444444,
+      "inside_clear_pixels": 12363,
+      "outside_clear_pixels": 32461,
+      "inside_changed_pixels": 11347,
+      "outside_changed_pixels": 21324,
+      "inside_change_fraction": 0.9178192995227695,
+      "outside_change_fraction": 0.6569113705677583
+    }
+  ]
+}

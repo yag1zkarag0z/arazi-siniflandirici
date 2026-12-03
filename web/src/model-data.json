@@ -1,0 +1,40 @@
+{
+  "imageSize": 64,
+  "classes": [
+    "Yıllık ekin",
+    "Orman",
+    "Otsu bitki örtüsü",
+    "Otoyol",
+    "Sanayi alanı",
+    "Mera",
+    "Çok yıllık ekin",
+    "Yerleşim",
+    "Nehir",
+    "Deniz / göl"
+  ],
+  "examples": [
+    {
+      "file": "AnnualCrop_1.png",
+      "label": "Yıllık ekin"
+    },
+    {
+      "file": "Forest_1003.png",
+      "label": "Orman"
+    },
+    {
+      "file": "Residential_100.png",
+      "label": "Yerleşim"
+    },
+    {
+      "file": "SeaLake_100.png",
+      "label": "Deniz / göl"
+    }
+  ],
+  "testAccuracy": 0.8714814814814815,
+  "macroF1": 0.8299551693872826,
+  "testSize": 5400,
+  "temperature": 1.25611,
+  "minScore": 0.62,
+  "domainCutoff": -0.7770082215422617,
+  "modelVersion": "724395b1ec01"
+}
