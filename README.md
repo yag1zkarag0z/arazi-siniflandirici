@@ -34,16 +34,16 @@ The evaluation measures agreement with another satellite-derived map. A class di
 
 ### Deploy
 
-For a single service, build the container from this directory and expose the app port. The container uses `PORT` when the host supplies it, with 8784 as the default.
+For a single service, build the container from this directory and expose the app port. The container listens on port 80 by default and honors `PORT` when the hosting service sets it.
 
 ```bash
 docker build -t land-cover-explorer .
-docker run --rm -p 8784:8784 land-cover-explorer
+docker run --rm -p 8784:80 land-cover-explorer
 ```
 
 For a single public link, connect the Git repository to [Render as a Docker Web Service](https://render.com/docs/docker). Keep the repository root and the default `Dockerfile` path. Leave Docker Command blank so Render uses the command in the image. Use `/api/health` as the health check path.
 
-[Vercel Container Runtime](https://vercel.com/docs/functions/runtimes/container) can also build the full app in beta. Import the repository root, select **Container** and set `PORT=8784` in the project environment. Vercel Functions payload and runtime limits apply to the analysis API.
+[Vercel Container Runtime](https://vercel.com/docs/functions/runtimes/container) can also build the full app in beta. Import the repository root and select **Container**. The container default matches Vercel's default port 80. Vercel Functions payload and runtime limits apply to the analysis API.
 
 For a split deployment, run `geo_api:app` on a Python or container host. Set `MAP_UI_ORIGINS` on the backend to the deployed frontend origin. In Vercel import from `web` and set the frontend build variable `VITE_ANALYSIS_API_URL` to the HTTPS backend origin.
 
